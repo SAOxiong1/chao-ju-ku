@@ -13,7 +13,7 @@
 
   var favorites = new Set(load(FAV_KEY, []));
   var myItems = load(ITEMS_KEY, []); // {id,title,url,kind,category,note,createdAt}
-  var tab = "all";
+  var tab = "direct"; // 直接听为默认首屏
   var query = "";
   var showAdd = false;
   var opened = new Set(); // direct ids with iframe loaded
@@ -21,12 +21,20 @@
   var confirmDeleteId = null;
 
   var TABS = [
-    { key: "all", label: "全部" },
     { key: "direct", label: "直接听" },
-    { key: "albums", label: "平台入口" },
-    { key: "plays", label: "经典剧目" },
+    { key: "mine", label: "我的收纳" },
     { key: "favorites", label: "我的收藏" },
-    { key: "mine", label: "我的收纳" }
+    { key: "albums", label: "平台入口·需跳" },
+    { key: "plays", label: "经典剧目" }
+  ];
+  // 国内可直听（B站）排前面，国外源排后面并标注。
+  function isDomestic(d) { return d.sourceLabel === "Bilibili"; }
+  var DIRECT_SECTIONS = [
+    { title: "国内可直听 · B站全剧", domestic: true, group: "全剧视频" },
+    { title: "国内可直听 · B站选段/唱段", domestic: true, group: "选段/唱段" },
+    { title: "国外源 · 老唱片 MP3（国内网络可能打不开）", domestic: false, group: "老唱片 MP3" },
+    { title: "国外源 · 全剧视频（国内网络可能打不开）", domestic: false, group: "全剧视频" },
+    { title: "国外源 · 选段/唱段（国内网络可能打不开）", domestic: false, group: "选段/唱段" }
   ];
 
   function esc(s) {
@@ -57,7 +65,7 @@
   }
 
   function directCard(d) {
-    var badge = d.kind === "video" ? "视频 · 页内播" : "MP3 · 页内听";
+    var badge = isDomestic(d) ? "国内可直听 · B站" : "国外源 · 国内网络可能打不开";
     var player;
     if (d.kind === "mp3") {
       player = '<audio controls preload="none" src="' + esc(d.playUrl) + '" aria-label="播放「' + esc(d.title) + '」"></audio>';
@@ -68,7 +76,7 @@
       player = '<button type="button" class="btn-play" data-open="' + esc(d.id) + '" aria-label="在页内播放「' + esc(d.title) + '」">▶ 点开就在这里' +
         (d.kind === "video" ? "看" : "听") + "</button>";
     }
-    return '<li class="card"><div class="card-top"><span class="badge badge-accent">' + badge + "</span>" +
+    return '<li class="card"><div class="card-top"><span class="badge ' + (isDomestic(d) ? "badge-accent" : "badge-soft") + '">' + badge + "</span>" +
       favBtn("direct:" + d.id, "「" + d.title + "」") + "</div>" +
       "<h4>" + esc(d.title) + '</h4><p class="meta">' + esc(d.meta) + '</p><p class="desc">' + esc(d.desc) + "</p>" +
       '<div class="play-area">' + player + "</div>" +
@@ -160,15 +168,17 @@
   }
 
   function render() {
+    var domesticCount = D.DIRECT_ITEMS.filter(isDomestic).length;
     document.getElementById("intro").textContent =
-      "先听「直接听」：" + D.DIRECT_ITEMS.length + " 条免费流播，点开就在本页播，不跳别的 App。" +
-      "免费可直听的潮剧存量有限，以老唱片和馆藏转录为主；现代全剧多在平台版权库里，" +
-      "下方目录标「需跳平台」的要点开去原平台听。现收 " + D.ALBUMS.length + " 个平台入口、" +
-      D.PLAYS.length + " 部经典剧目，按分类分组、组内按热度排，目录核实于 " + D.CATALOG_DATE + "。" +
-      "你自己的链接收进「我的收纳」，同样直接在本页播放。";
+      D.DIRECT_ITEMS.length + " 条直接听，其中 " + domesticCount + " 条是 B站国内可直听，点开就在这里播，不跳别的 App；" +
+      "另有 " + (D.DIRECT_ITEMS.length - domesticCount) + " 条国外源（老唱片馆藏等），已标注，国内网络可能打不开。" +
+      "为什么之前大部分不能在网页里听？喜马拉雅、汽水这些平台不提供官方嵌入播放器，音频在它们自己的版权库里，" +
+      "只能跳回原平台听；能合法嵌进网页播的主要是 B站、YouTube 的官方播放器和馆藏免费流播。" +
+      "这次把 B站直听补到 " + domesticCount + " 条并放在首屏，平台目录降到后面的「平台入口·需跳」页签。目录核实于 " + D.CATALOG_DATE + "。";
 
     document.getElementById("tabs").innerHTML = TABS.map(function (t) {
-      var extra = t.key === "favorites" && favorites.size ? " " + favorites.size
+      var extra = t.key === "direct" ? " " + D.DIRECT_ITEMS.length
+        : t.key === "favorites" && favorites.size ? " " + favorites.size
         : t.key === "mine" && myItems.length ? " " + myItems.length : "";
       return '<button type="button" data-tab="' + t.key + '" aria-pressed="' + (tab === t.key) + '">' + t.label + extra + "</button>";
     }).join("");
@@ -179,18 +189,19 @@
     var mine = myItems.filter(function (i) { return match(i.title, i.category, i.note); });
     var html = "";
 
-    if (tab === "all" || tab === "direct") {
-      html += '<section aria-label="直接听">' + sectionTitle("▶", "直接听 · 不跳 App", "免费流播，点开就在这里播；视频类已单独标注");
+    if (query || tab === "direct") {
+      html += '<section aria-label="直接听">' + sectionTitle("▶", "直接听 · " + D.DIRECT_ITEMS.length + " 条", "国内可直听在前，国外源在后；组内按播放量排");
       if (!direct.length) html += empty("直接听里没有搜到这一项，换个词试试。");
-      else D.DIRECT_GROUPS.forEach(function (g) {
-        var items = direct.filter(function (d) { return d.group === g; });
+      else DIRECT_SECTIONS.forEach(function (sec) {
+        var items = direct.filter(function (d) { return d.group === sec.group && isDomestic(d) === sec.domestic; })
+          .sort(function (a, b) { return (b.plays || -1) - (a.plays || -1); });
         if (!items.length) return;
-        html += groupTitle(g, items.length) + '<ul class="grid">' + items.map(directCard).join("") + "</ul></div>";
+        html += groupTitle(sec.title, items.length) + '<ul class="grid">' + items.map(directCard).join("") + "</ul></div>";
       });
-      html += '<p class="intro">直听区会持续补充。想听的现代全剧在下方目录里，标「需跳平台」的要去原平台；你自己的链接点右上角「收纳」放进来，也能在这里直接听。</p></section>';
+      html += '<p class="intro">直听会继续往里补，优先补国内可播的 B站版。喜马拉雅等平台专辑在「平台入口·需跳」页签里，标了需跳平台，不和直接听混排；你自己的链接点右上角「收纳」放进来，也能直接听。</p></section>';
     }
 
-    if (tab === "all" || tab === "albums") {
+    if (query || tab === "albums") {
       html += '<section aria-label="平台入口">' + sectionTitle("◎", "平台入口", "需跳平台收听；按分类分组，组内按播放量从高到低");
       if (!albums.length) html += empty("没有搜到这样的专辑，换个词试试。");
       else {
@@ -204,7 +215,7 @@
       html += "</section>";
     }
 
-    if (tab === "all" || tab === "plays") {
+    if (query || tab === "plays") {
       html += '<section aria-label="经典剧目索引">' + sectionTitle("☰", "经典剧目", "按题材分组，组内按经典知名度排；复制剧名去喜马拉雅搜单集");
       if (!plays.length) html += empty("没有搜到这部剧，换个词试试。");
       else {
@@ -218,7 +229,7 @@
       html += "</section>";
     }
 
-    if (tab === "favorites") {
+    if (!query && tab === "favorites") {
       var fd = direct.filter(function (d) { return favorites.has("direct:" + d.id); });
       var fa = albums.filter(function (a) { return favorites.has("album:" + a.id); });
       var fp = plays.filter(function (p) { return favorites.has("play:" + p.title); });
@@ -235,7 +246,7 @@
       html += "</section>";
     }
 
-    if (tab === "all" || tab === "direct" || tab === "mine") {
+    if (query || tab === "mine") {
       html += '<section aria-label="我的收纳">' + sectionTitle("♪", "我的收纳", "自己的链接，在这里直接听（保存在本浏览器）") + addPanel();
       if (!mine.length) html += empty(query ? "我的收纳里没有搜到这一项。" : "还没有自己的收纳。点右上角「收纳」，把链接放进来。");
       else html += '<ul class="grid">' + mine.map(myItemCard).join("") + "</ul>";

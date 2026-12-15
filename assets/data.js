@@ -1,5 +1,6 @@
 // 潮剧目录数据（核实于 2026-12-15，持续收纳、严格去重）
-// 去重：同一专辑多平台只留一条；同剧不同版本标注区别。排序：分类分组，组内按热度/知名度。
+// 直接听 64 条：国内可直听（B站官方嵌入）49 条在前，国外源（Archive/YouTube/Bandcamp）15 条标注国内网络可能打不开。
+// 去重：同一专辑多平台只留一条；同剧不同版本标注区别。排序：分类分组，组内按热度/播放量。
 // 直接听为来源站免费流播/官方嵌入，不下载、不转存；平台入口需跳原平台。
 window.CHAO_DATA = {
   "CATALOG_DATE": "2026-12-15",
@@ -725,7 +726,8 @@ window.CHAO_DATA = {
       "desc": "仙女三姐下凡人间的神话全剧，空间内直接播。",
       "sourceLabel": "Bilibili",
       "sourceUrl": "https://www.bilibili.com/video/BV1VC4y1p7n3",
-      "playUrl": "https://player.bilibili.com/player.html?bvid=BV1VC4y1p7n3&autoplay=0"
+      "playUrl": "https://player.bilibili.com/player.html?bvid=BV1VC4y1p7n3&autoplay=0",
+      "plays": 11000
     },
     {
       "id": "direct-xiaoyaogong",
@@ -736,7 +738,8 @@ window.CHAO_DATA = {
       "desc": "逍遥宫中的神话传奇全剧，空间内直接播。",
       "sourceLabel": "Bilibili",
       "sourceUrl": "https://www.bilibili.com/video/BV1poo9BAEh8/",
-      "playUrl": "https://player.bilibili.com/player.html?bvid=BV1poo9BAEh8&autoplay=0"
+      "playUrl": "https://player.bilibili.com/player.html?bvid=BV1poo9BAEh8&autoplay=0",
+      "plays": 2152
     },
     {
       "id": "direct-zhenjia-hantingmei",
@@ -747,7 +750,8 @@ window.CHAO_DATA = {
       "desc": "真假韩廷美身份难辨，公堂之上见分晓。",
       "sourceLabel": "Bilibili",
       "sourceUrl": "https://www.bilibili.com/video/BV1LhrZYAEi4",
-      "playUrl": "https://player.bilibili.com/player.html?bvid=BV1LhrZYAEi4&autoplay=0"
+      "playUrl": "https://player.bilibili.com/player.html?bvid=BV1LhrZYAEi4&autoplay=0",
+      "plays": 3921
     },
     {
       "id": "direct-huangzi-zhengguo",
@@ -758,7 +762,8 @@ window.CHAO_DATA = {
       "desc": "皇子争夺王位的宫廷全剧，空间内直接播。",
       "sourceLabel": "Bilibili",
       "sourceUrl": "https://www.bilibili.com/video/BV16wCjYZE5n/",
-      "playUrl": "https://player.bilibili.com/player.html?bvid=BV16wCjYZE5n&autoplay=0"
+      "playUrl": "https://player.bilibili.com/player.html?bvid=BV16wCjYZE5n&autoplay=0",
+      "plays": 8569
     },
     {
       "id": "direct-suliuniang-ertuan",
@@ -813,7 +818,8 @@ window.CHAO_DATA = {
       "desc": "传统版，詹春湘饰陈璧娘，首演姚璇秋。空间内直接播。",
       "sourceLabel": "Bilibili",
       "sourceUrl": "https://www.bilibili.com/video/BV1E1ekzHEHG/",
-      "playUrl": "https://player.bilibili.com/player.html?bvid=BV1E1ekzHEHG&autoplay=0"
+      "playUrl": "https://player.bilibili.com/player.html?bvid=BV1E1ekzHEHG&autoplay=0",
+      "plays": 4221
     },
     {
       "id": "direct-huoshao-linjianglou",
@@ -857,7 +863,8 @@ window.CHAO_DATA = {
       "desc": "揭阳潮剧团演员林玉的剧目唱段合集一，共 10 段。",
       "sourceLabel": "Bilibili",
       "sourceUrl": "https://www.bilibili.com/video/BV1Q3411976k/",
-      "playUrl": "https://player.bilibili.com/player.html?bvid=BV1Q3411976k&autoplay=0"
+      "playUrl": "https://player.bilibili.com/player.html?bvid=BV1Q3411976k&autoplay=0",
+      "plays": 2828
     },
     {
       "id": "direct-gaoqinfu-2026",
@@ -891,6 +898,486 @@ window.CHAO_DATA = {
       "sourceLabel": "Bilibili",
       "sourceUrl": "https://www.bilibili.com/video/BV1Q3411G7j8/",
       "playUrl": "https://player.bilibili.com/player.html?bvid=BV1Q3411G7j8&autoplay=0"
+    },
+    {
+      "id": "direct-bili-zhaoshaoqing-quanju",
+      "title": "《赵少卿》全剧・广东粤东潮剧院",
+      "group": "全剧视频",
+      "kind": "video",
+      "meta": "视频 · B站官方播放器 · 约 14.6 万播放",
+      "desc": "广东粤东潮剧院大型古装潮剧全剧，本次收录中播放量最高的一条。",
+      "sourceLabel": "Bilibili",
+      "sourceUrl": "https://www.bilibili.com/video/BV1K65VzeEG1/",
+      "playUrl": "https://player.bilibili.com/player.html?bvid=BV1K65VzeEG1&autoplay=0",
+      "plays": 146000
+    },
+    {
+      "id": "direct-bili-zhuangyuan-qigai",
+      "title": "《状元与乞丐》新加坡馀娱儒乐社",
+      "group": "全剧视频",
+      "kind": "video",
+      "meta": "视频 · B站官方播放器 · 约 12.3 万播放",
+      "desc": "新加坡馀娱儒乐社全剧，空间内直接播。",
+      "sourceLabel": "Bilibili",
+      "sourceUrl": "https://www.bilibili.com/video/BV1MP3czfEik/",
+      "playUrl": "https://player.bilibili.com/player.html?bvid=BV1MP3czfEik&autoplay=0",
+      "plays": 123000
+    },
+    {
+      "id": "direct-bili-xuejian-nanlianggong",
+      "title": "《血溅南梁宫》全集・广东潮剧院二团",
+      "group": "全剧视频",
+      "kind": "video",
+      "meta": "视频 · B站官方播放器 · 约 11.2 万播放",
+      "desc": "中视出版版，广东潮剧院二团全集。",
+      "sourceLabel": "Bilibili",
+      "sourceUrl": "https://www.bilibili.com/video/BV1de41157ze/",
+      "playUrl": "https://player.bilibili.com/player.html?bvid=BV1de41157ze&autoplay=0",
+      "plays": 112000
+    },
+    {
+      "id": "direct-bili-zhangchunlang-film",
+      "title": "潮剧电影《张春郎》・广东潮剧院一团",
+      "group": "全剧视频",
+      "kind": "video",
+      "meta": "视频 · B站官方播放器 · 约 7.6 万播放",
+      "desc": "广东潮剧院一团潮剧电影版。",
+      "sourceLabel": "Bilibili",
+      "sourceUrl": "https://www.bilibili.com/video/BV12g411t7Wu/",
+      "playUrl": "https://player.bilibili.com/player.html?bvid=BV12g411t7Wu&autoplay=0",
+      "plays": 76000
+    },
+    {
+      "id": "direct-bili-baogong-pei-qing",
+      "title": "《包公赔情》刘小丽、黄盛典主演",
+      "group": "全剧视频",
+      "kind": "video",
+      "meta": "视频 · B站官方播放器 · 约 7.5 万播放",
+      "desc": "刘小丽、黄盛典主演，空间内直接播。",
+      "sourceLabel": "Bilibili",
+      "sourceUrl": "https://www.bilibili.com/video/BV1Bi4y1E7yx/",
+      "playUrl": "https://player.bilibili.com/player.html?bvid=BV1Bi4y1E7yx&autoplay=0",
+      "plays": 75000
+    },
+    {
+      "id": "direct-bili-qizi-jiujia",
+      "title": "《七子救驾》上集・南澳潮剧团",
+      "group": "全剧视频",
+      "kind": "video",
+      "meta": "视频 · B站官方播放器 · 约 7.1 万播放",
+      "desc": "南澳潮剧团全剧上集。",
+      "sourceLabel": "Bilibili",
+      "sourceUrl": "https://www.bilibili.com/video/BV1ei421m7Ff/",
+      "playUrl": "https://player.bilibili.com/player.html?bvid=BV1ei421m7Ff&autoplay=0",
+      "plays": 71000
+    },
+    {
+      "id": "direct-bili-chensan-wuniang-film",
+      "title": "潮剧电影《陈三五娘》姚璇秋、黄清城、萧南英",
+      "group": "全剧视频",
+      "kind": "video",
+      "meta": "视频 · B站官方播放器 · 约 7 万播放",
+      "desc": "姚璇秋、黄清城、萧南英等主演的潮剧电影，荔镜记故事的国内直听版。",
+      "sourceLabel": "Bilibili",
+      "sourceUrl": "https://www.bilibili.com/video/BV17G4y1e7jx/",
+      "playUrl": "https://player.bilibili.com/player.html?bvid=BV17G4y1e7jx&autoplay=0",
+      "plays": 70000
+    },
+    {
+      "id": "direct-bili-sanshen-zhuangyuanqi",
+      "title": "《三审状元妻》（又名《孽海鸳鸯》）配音潮剧",
+      "group": "全剧视频",
+      "kind": "video",
+      "meta": "视频 · B站官方播放器 · 约 6.9 万播放",
+      "desc": "配音潮剧全剧，又名《孽海鸳鸯》。",
+      "sourceLabel": "Bilibili",
+      "sourceUrl": "https://www.bilibili.com/video/BV1ggjKzZEXK/",
+      "playUrl": "https://player.bilibili.com/player.html?bvid=BV1ggjKzZEXK&autoplay=0",
+      "plays": 69000
+    },
+    {
+      "id": "direct-bili-zhuangyuan-an",
+      "title": "《状元案》广东实验潮剧团",
+      "group": "全剧视频",
+      "kind": "video",
+      "meta": "视频 · B站官方播放器 · 约 5.9 万播放",
+      "desc": "广东实验潮剧团全剧，空间内直接播。",
+      "sourceLabel": "Bilibili",
+      "sourceUrl": "https://www.bilibili.com/video/BV1WCpJzNE7e/",
+      "playUrl": "https://player.bilibili.com/player.html?bvid=BV1WCpJzNE7e&autoplay=0",
+      "plays": 59000
+    },
+    {
+      "id": "direct-bili-silang-tanmu-peiyin",
+      "title": "《四郎探母》香港香江潮剧团配音・揭西潮剧团配像",
+      "group": "全剧视频",
+      "kind": "video",
+      "meta": "视频 · B站官方播放器 · 约 5.8 万播放",
+      "desc": "香港香江潮剧团配音、揭西潮剧团配像的配音潮剧。",
+      "sourceLabel": "Bilibili",
+      "sourceUrl": "https://www.bilibili.com/video/BV1377jzoEwg/",
+      "playUrl": "https://player.bilibili.com/player.html?bvid=BV1377jzoEwg&autoplay=0",
+      "plays": 58000
+    },
+    {
+      "id": "direct-bili-sanjin-qinwanggong",
+      "title": "《三进亲王宫》第一集・潮阳市潮剧团",
+      "group": "全剧视频",
+      "kind": "video",
+      "meta": "视频 · B站官方播放器 · 约 5.1 万播放",
+      "desc": "潮阳市潮剧团全剧第一集。",
+      "sourceLabel": "Bilibili",
+      "sourceUrl": "https://www.bilibili.com/video/BV1hfHyeoExe/",
+      "playUrl": "https://player.bilibili.com/player.html?bvid=BV1hfHyeoExe&autoplay=0",
+      "plays": 51000
+    },
+    {
+      "id": "direct-bili-yimen-sizhuangyuan",
+      "title": "《一门四状元》香港玉梨春潮剧团配音",
+      "group": "全剧视频",
+      "kind": "video",
+      "meta": "视频 · B站官方播放器 · 约 4.8 万播放",
+      "desc": "香港玉梨春潮剧团配音潮剧。",
+      "sourceLabel": "Bilibili",
+      "sourceUrl": "https://www.bilibili.com/video/BV1B1jgznEWb/",
+      "playUrl": "https://player.bilibili.com/player.html?bvid=BV1B1jgznEWb&autoplay=0",
+      "plays": 48000
+    },
+    {
+      "id": "direct-bili-baiyushan",
+      "title": "《白玉扇》普宁潮剧团",
+      "group": "全剧视频",
+      "kind": "video",
+      "meta": "视频 · B站官方播放器 · 约 4.1 万播放",
+      "desc": "广东省普宁县潮剧一团全剧。",
+      "sourceLabel": "Bilibili",
+      "sourceUrl": "https://www.bilibili.com/video/BV1Ag4y1x7Ao/",
+      "playUrl": "https://player.bilibili.com/player.html?bvid=BV1Ag4y1x7Ao&autoplay=0",
+      "plays": 41000
+    },
+    {
+      "id": "direct-bili-xipei-yuanyang",
+      "title": "《喜配鸳鸯》新加坡馀娱儒剧社",
+      "group": "全剧视频",
+      "kind": "video",
+      "meta": "视频 · B站官方播放器 · 约 4 万播放",
+      "desc": "新加坡馀娱儒剧社全剧，空间内直接播。",
+      "sourceLabel": "Bilibili",
+      "sourceUrl": "https://www.bilibili.com/video/BV15g411i7sV/",
+      "playUrl": "https://player.bilibili.com/player.html?bvid=BV15g411i7sV&autoplay=0",
+      "plays": 40000
+    },
+    {
+      "id": "direct-bili-zhaoshi-guer",
+      "title": "《赵氏孤儿》广东潮剧院一团（超清）",
+      "group": "全剧视频",
+      "kind": "video",
+      "meta": "视频 · B站官方播放器 · 约 4 万播放",
+      "desc": "广东潮剧院一团超清版全剧。",
+      "sourceLabel": "Bilibili",
+      "sourceUrl": "https://www.bilibili.com/video/BV1X64y1M7hn/",
+      "playUrl": "https://player.bilibili.com/player.html?bvid=BV1X64y1M7hn&autoplay=0",
+      "plays": 40000
+    },
+    {
+      "id": "direct-bili-yuci-longfengbi",
+      "title": "《御赐龙凤璧》上集・福建东山禄源潮剧团",
+      "group": "全剧视频",
+      "kind": "video",
+      "meta": "视频 · B站官方播放器 · 约 3.7 万播放",
+      "desc": "福建东山禄源潮剧团全剧上集。",
+      "sourceLabel": "Bilibili",
+      "sourceUrl": "https://www.bilibili.com/video/BV1m8xLzMEat/",
+      "playUrl": "https://player.bilibili.com/player.html?bvid=BV1m8xLzMEat&autoplay=0",
+      "plays": 37000
+    },
+    {
+      "id": "direct-bili-chuncaochuangtang",
+      "title": "《春草闯堂》蔡明晖版・广东潮剧院一团",
+      "group": "全剧视频",
+      "kind": "video",
+      "meta": "视频 · B站官方播放器 · 约 3.5 万播放",
+      "desc": "广东潮剧院一团蔡明晖版全剧，经典喜剧。",
+      "sourceLabel": "Bilibili",
+      "sourceUrl": "https://www.bilibili.com/video/BV1c5GqzQEx7/",
+      "playUrl": "https://player.bilibili.com/player.html?bvid=BV1c5GqzQEx7&autoplay=0",
+      "plays": 35000
+    },
+    {
+      "id": "direct-bili-hairui-pingyuan",
+      "title": "《海瑞平冤》上集・潮州市潮剧团",
+      "group": "全剧视频",
+      "kind": "video",
+      "meta": "视频 · B站官方播放器 · 约 3.2 万播放",
+      "desc": "潮州市潮剧团全剧上集。",
+      "sourceLabel": "Bilibili",
+      "sourceUrl": "https://www.bilibili.com/video/BV1cSqPY2EG5/",
+      "playUrl": "https://player.bilibili.com/player.html?bvid=BV1cSqPY2EG5&autoplay=0",
+      "plays": 32000
+    },
+    {
+      "id": "direct-bili-guifei-renqin",
+      "title": "《贵妃认亲》全剧・潮州市韩江潮剧团",
+      "group": "全剧视频",
+      "kind": "video",
+      "meta": "视频 · B站官方播放器 · 约 3.1 万播放",
+      "desc": "潮州市韩江潮剧团高清全剧。",
+      "sourceLabel": "Bilibili",
+      "sourceUrl": "https://www.bilibili.com/video/BV1DU7Q6GE1G/",
+      "playUrl": "https://player.bilibili.com/player.html?bvid=BV1DU7Q6GE1G&autoplay=0",
+      "plays": 31000
+    },
+    {
+      "id": "direct-bili-lienv-baofu",
+      "title": "《烈女报夫仇》香港东山剧艺社配音・云霄青年潮剧团配像",
+      "group": "全剧视频",
+      "kind": "video",
+      "meta": "视频 · B站官方播放器 · 约 3.1 万播放",
+      "desc": "香港东山剧艺社配音、福建云霄青年潮剧团配像。",
+      "sourceLabel": "Bilibili",
+      "sourceUrl": "https://www.bilibili.com/video/BV1fG41167bB/",
+      "playUrl": "https://player.bilibili.com/player.html?bvid=BV1fG41167bB&autoplay=0",
+      "plays": 31000
+    },
+    {
+      "id": "direct-bili-huanouji",
+      "title": "《换偶记》洪妙、黄振龙等（实况）",
+      "group": "全剧视频",
+      "kind": "video",
+      "meta": "视频 · B站官方播放器 · 约 3 万播放",
+      "desc": "洪妙、黄振龙等主演的实况潮剧。",
+      "sourceLabel": "Bilibili",
+      "sourceUrl": "https://www.bilibili.com/video/BV1yf4y1S7VB/",
+      "playUrl": "https://player.bilibili.com/player.html?bvid=BV1yf4y1S7VB&autoplay=0",
+      "plays": 30000
+    },
+    {
+      "id": "direct-bili-dahan-tianzi",
+      "title": "《大汉天子》上集・潮州市潮剧团",
+      "group": "全剧视频",
+      "kind": "video",
+      "meta": "视频 · B站官方播放器 · 约 2.6 万播放",
+      "desc": "潮州市潮剧团全剧上集。",
+      "sourceLabel": "Bilibili",
+      "sourceUrl": "https://www.bilibili.com/video/BV1PBKAz2EuN/",
+      "playUrl": "https://player.bilibili.com/player.html?bvid=BV1PBKAz2EuN&autoplay=0",
+      "plays": 26000
+    },
+    {
+      "id": "direct-bili-guqin-an",
+      "title": "《古琴案》广东潮剧院一团",
+      "group": "全剧视频",
+      "kind": "video",
+      "meta": "视频 · B站官方播放器 · 约 2.3 万播放",
+      "desc": "广东潮剧院一团演出，空间内直接播。",
+      "sourceLabel": "Bilibili",
+      "sourceUrl": "https://www.bilibili.com/video/BV1g5411h7Lo/",
+      "playUrl": "https://player.bilibili.com/player.html?bvid=BV1g5411h7Lo&autoplay=0",
+      "plays": 23000
+    },
+    {
+      "id": "direct-bili-tianzi-qiyuan",
+      "title": "《天子奇缘》上/下集全场・揭阳市潮剧团",
+      "group": "全剧视频",
+      "kind": "video",
+      "meta": "视频 · B站官方播放器 · 约 2.2 万播放",
+      "desc": "揭阳市潮剧团上/下集全场。",
+      "sourceLabel": "Bilibili",
+      "sourceUrl": "https://www.bilibili.com/video/BV1zGqSYBEr4/",
+      "playUrl": "https://player.bilibili.com/player.html?bvid=BV1zGqSYBEr4&autoplay=0",
+      "plays": 22000
+    },
+    {
+      "id": "direct-bili-hongshiyuan",
+      "title": "《红狮缘》广东潮剧院二团",
+      "group": "全剧视频",
+      "kind": "video",
+      "meta": "视频 · B站官方播放器 · 约 2.2 万播放",
+      "desc": "广东潮剧院二团全剧，空间内直接播。",
+      "sourceLabel": "Bilibili",
+      "sourceUrl": "https://www.bilibili.com/video/BV1XyqxYbEXs/",
+      "playUrl": "https://player.bilibili.com/player.html?bvid=BV1XyqxYbEXs&autoplay=0",
+      "plays": 22000
+    },
+    {
+      "id": "direct-bili-huishu",
+      "title": "《回书》黄盛典、郑健英、周细卿主演",
+      "group": "全剧视频",
+      "kind": "video",
+      "meta": "视频 · B站官方播放器 · 约 2 万播放",
+      "desc": "黄盛典、郑健英、周细卿主演。",
+      "sourceLabel": "Bilibili",
+      "sourceUrl": "https://www.bilibili.com/video/BV17p4y1Y7sB/",
+      "playUrl": "https://player.bilibili.com/player.html?bvid=BV17p4y1Y7sB&autoplay=0",
+      "plays": 20000
+    },
+    {
+      "id": "direct-bili-huanggu-fuguo",
+      "title": "《皇姑复国》广东饶平潮剧团（超清）",
+      "group": "全剧视频",
+      "kind": "video",
+      "meta": "视频 · B站官方播放器 · 约 1.9 万播放",
+      "desc": "广东饶平潮剧团超清版。",
+      "sourceLabel": "Bilibili",
+      "sourceUrl": "https://www.bilibili.com/video/BV1s741177qe/",
+      "playUrl": "https://player.bilibili.com/player.html?bvid=BV1s741177qe&autoplay=0",
+      "plays": 19000
+    },
+    {
+      "id": "direct-bili-ciyun-zouguo",
+      "title": "《慈云走国》揭阳市潮剧团",
+      "group": "全剧视频",
+      "kind": "video",
+      "meta": "视频 · B站官方播放器 · 约 1.9 万播放",
+      "desc": "揭阳市潮剧团全剧，空间内直接播。",
+      "sourceLabel": "Bilibili",
+      "sourceUrl": "https://www.bilibili.com/video/BV1AM411Z72M/",
+      "playUrl": "https://player.bilibili.com/player.html?bvid=BV1AM411Z72M&autoplay=0",
+      "plays": 19000
+    },
+    {
+      "id": "direct-bili-lijingji-zhangyihuang",
+      "title": "《荔镜记》张怡凰、林初发、吴玉东、陈鸿飞、翁松梅",
+      "group": "全剧视频",
+      "kind": "video",
+      "meta": "视频 · B站官方播放器 · 约 1.8 万播放",
+      "desc": "2021年第九届深圳市戏曲名剧名家展演版，八场全剧，国内直听的荔镜记。",
+      "sourceLabel": "Bilibili",
+      "sourceUrl": "https://www.bilibili.com/video/BV1nG411A7LS/",
+      "playUrl": "https://player.bilibili.com/player.html?bvid=BV1nG411A7LS&autoplay=0",
+      "plays": 18000
+    },
+    {
+      "id": "direct-bili-shuangying-jiuguo",
+      "title": "《双英救国》上集・南澳潮剧团",
+      "group": "全剧视频",
+      "kind": "video",
+      "meta": "视频 · B站官方播放器 · 约 1.7 万播放",
+      "desc": "南澳潮剧团全剧上集。",
+      "sourceLabel": "Bilibili",
+      "sourceUrl": "https://www.bilibili.com/video/BV1gm411k7DY/",
+      "playUrl": "https://player.bilibili.com/player.html?bvid=BV1gm411k7DY&autoplay=0",
+      "plays": 17000
+    },
+    {
+      "id": "direct-bili-yuhudie",
+      "title": "《玉蝴蝶》上/下集全场・澄海市潮剧团",
+      "group": "全剧视频",
+      "kind": "video",
+      "meta": "视频 · B站官方播放器 · 约 1.5 万播放",
+      "desc": "澄海市潮剧团上/下集全场。",
+      "sourceLabel": "Bilibili",
+      "sourceUrl": "https://www.bilibili.com/video/BV1B2z2YvEzC/",
+      "playUrl": "https://player.bilibili.com/player.html?bvid=BV1B2z2YvEzC&autoplay=0",
+      "plays": 15000
+    },
+    {
+      "id": "direct-bili-jiepaiguan",
+      "title": "《界牌关》广东揭阳市潮剧团（超清）",
+      "group": "全剧视频",
+      "kind": "video",
+      "meta": "视频 · B站官方播放器 · 约 1.4 万播放",
+      "desc": "广东揭阳市潮剧团超清版。",
+      "sourceLabel": "Bilibili",
+      "sourceUrl": "https://www.bilibili.com/video/BV1Np4y1C7TY/",
+      "playUrl": "https://player.bilibili.com/player.html?bvid=BV1Np4y1C7TY&autoplay=0",
+      "plays": 14000
+    },
+    {
+      "id": "direct-bili-huyang-gongzhu",
+      "title": "《湖阳公主》上/下集全场・揭阳市潮剧团",
+      "group": "全剧视频",
+      "kind": "video",
+      "meta": "视频 · B站官方播放器 · 约 8277 播放",
+      "desc": "揭阳市潮剧团上/下集全场。",
+      "sourceLabel": "Bilibili",
+      "sourceUrl": "https://www.bilibili.com/video/BV1LHSUYoEN1/",
+      "playUrl": "https://player.bilibili.com/player.html?bvid=BV1LHSUYoEN1&autoplay=0",
+      "plays": 8277
+    },
+    {
+      "id": "direct-bili-dajinzhi",
+      "title": "《打金枝》揭阳市潮剧一团",
+      "group": "全剧视频",
+      "kind": "video",
+      "meta": "视频 · B站官方播放器 · 约 5690 播放",
+      "desc": "揭阳市潮剧一团演出，空间内直接播。",
+      "sourceLabel": "Bilibili",
+      "sourceUrl": "https://www.bilibili.com/video/BV16cSgYoEGW/",
+      "playUrl": "https://player.bilibili.com/player.html?bvid=BV16cSgYoEGW&autoplay=0",
+      "plays": 5690
+    },
+    {
+      "id": "direct-bili-liumingzhu",
+      "title": "《刘明珠三闹金銮》上/下集全场・澄海潮剧团",
+      "group": "全剧视频",
+      "kind": "video",
+      "meta": "视频 · B站官方播放器 · 约 4756 播放",
+      "desc": "澄海潮剧团上/下集全场，刘明珠故事全剧。",
+      "sourceLabel": "Bilibili",
+      "sourceUrl": "https://www.bilibili.com/video/BV1LPWCeYEuj/",
+      "playUrl": "https://player.bilibili.com/player.html?bvid=BV1LPWCeYEuj&autoplay=0",
+      "plays": 4756
+    },
+    {
+      "id": "direct-bili-zhangchunlang-changduan",
+      "title": "《张春郎削发》纯享版唱段合集",
+      "group": "选段/唱段",
+      "kind": "video",
+      "meta": "视频 · B站官方播放器 · 约 8.2 万播放",
+      "desc": "张春郎削发唱段纯享合集，本次收录的选段中播放量最高。",
+      "sourceLabel": "Bilibili",
+      "sourceUrl": "https://www.bilibili.com/video/BV1au4y1z79g/",
+      "playUrl": "https://player.bilibili.com/player.html?bvid=BV1au4y1z79g&autoplay=0",
+      "plays": 82000
+    },
+    {
+      "id": "direct-bili-you-xiu-zhuanji",
+      "title": "优秀潮剧节目专辑・精品荟萃",
+      "group": "选段/唱段",
+      "kind": "video",
+      "meta": "视频 · B站官方播放器 · 约 5.4 万播放",
+      "desc": "优秀潮剧节目精品荟萃专辑，空间内直接播。",
+      "sourceLabel": "Bilibili",
+      "sourceUrl": "https://www.bilibili.com/video/BV1754y1e7ja/",
+      "playUrl": "https://player.bilibili.com/player.html?bvid=BV1754y1e7ja&autoplay=0",
+      "plays": 54000
+    },
+    {
+      "id": "direct-bili-bianben-hongmiao",
+      "title": "《辩本》（杨令婆辩本）洪妙实况录像字幕版",
+      "group": "选段/唱段",
+      "kind": "video",
+      "meta": "视频 · B站官方播放器 · 约 3.5 万播放",
+      "desc": "传世经典，洪妙主演的辩本实况录像字幕版。",
+      "sourceLabel": "Bilibili",
+      "sourceUrl": "https://www.bilibili.com/video/BV1GT411z7sZ/",
+      "playUrl": "https://player.bilibili.com/player.html?bvid=BV1GT411z7sZ&autoplay=0",
+      "plays": 35000
+    },
+    {
+      "id": "direct-bili-silang-jianqi",
+      "title": "《四郎探母·见妻》谢紫榆、黄晓佳",
+      "group": "选段/唱段",
+      "kind": "video",
+      "meta": "视频 · B站官方播放器 · 约 2.8 万播放",
+      "desc": "谢紫榆、黄晓佳主演的见妻一折。",
+      "sourceLabel": "Bilibili",
+      "sourceUrl": "https://www.bilibili.com/video/BV1tq4y1H7En/",
+      "playUrl": "https://player.bilibili.com/player.html?bvid=BV1tq4y1H7En&autoplay=0",
+      "plays": 28000
+    },
+    {
+      "id": "direct-bili-gaoqinfu",
+      "title": "《告亲夫》郑健英、王少瑜、陈文炎、陈光耀、刘小丽",
+      "group": "选段/唱段",
+      "kind": "video",
+      "meta": "视频 · B站官方播放器 · 约 2.4 万播放",
+      "desc": "国内直听版告亲夫，与国外源里泰国演出第一场是不同版本。",
+      "sourceLabel": "Bilibili",
+      "sourceUrl": "https://www.bilibili.com/video/BV1od4y1d7RP/",
+      "playUrl": "https://player.bilibili.com/player.html?bvid=BV1od4y1d7RP&autoplay=0",
+      "plays": 24000
     }
   ],
   "PLAY_GENRES": [
