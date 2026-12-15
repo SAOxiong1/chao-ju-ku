@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>潮剧库 · 直接听潮剧</title>
+<meta name="description" content="潮剧库：24 条直接听免费流播、48 个平台入口、56 部经典剧目，按分类分组、组内按热度排序。">
+<link rel="icon" href="assets/stage.webp">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<main class="wrap">
+  <header class="hero">
+    <img src="assets/stage.webp" alt="潮剧戏台插画：月下松枝旁，生旦二人登台">
+    <div class="hero-shade"></div>
+    <div class="hero-text">
+      <p class="hero-kicker">潮汕戏台</p>
+      <h1>潮剧</h1>
+      <p class="hero-sub">专辑入口、经典剧目、自己的链接，都收在这里慢慢听。</p>
+    </div>
+    <span class="seal">持续收纳</span>
+  </header>
+
+  <p class="intro" id="intro"></p>
+
+  <div class="toolbar">
+    <label class="search">
+      <span class="sr-only">搜索剧名、专辑或我的收纳</span>
+      <span class="search-icon" aria-hidden="true">⌕</span>
+      <input id="search" type="search" placeholder="搜剧名，如：荔镜记、选段、全剧…" autocomplete="off">
+      <button id="clear-search" type="button" aria-label="清空搜索" hidden>×</button>
+    </label>
+    <button id="add-btn" type="button" class="btn-accent">＋ 收纳</button>
+  </div>
+
+  <nav class="tabs" aria-label="分类" id="tabs"></nav>
+  <p class="notice" id="notice" role="status" hidden></p>
+  <div id="content"></div>
+
+  <footer>
+    「直接听」为来源站免费流播（老唱片/馆藏转录与官方嵌入），版权归原权利方；本站不下载、不转存任何音频，平台专辑只做目录入口，标「需跳平台」的要点开去原平台听。
+    收藏与自加链接保存在本浏览器 localStorage，换设备不会同步。上传自己的 MP3 文件 GitHub 版暂不支持，请回 Muse 潮剧空间使用。
+  </footer>
+</main>
+<script src="assets/data.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>
